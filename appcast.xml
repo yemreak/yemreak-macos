@@ -6,17 +6,17 @@
     <description>Most recent updates for yemreak macOS</description>
     <language>en</language>
     <item>
-      <title>Version 0.5.0</title>
-      <pubDate>Tue, 09 Dec 2025 03:08:16 +0000</pubDate>
-      <sparkle:version>500</sparkle:version>
-      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <title>Version 0.5.1</title>
+      <pubDate>Sat, 20 Dec 2025 17:17:54 +0000</pubDate>
+      <sparkle:version>501</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/yemreak/yemreak-macos/releases/download/v0.5.0/yemreak-macOS.dmg"
-        sparkle:edSignature="TFVqvhTkSaGufKSb2RzwSnyLWEhoDHSJw8vSaxEFtv354HBJYhlpMgHVz+8n6aTYK/U6KzKJBPtO5F9A7GQvAA=="
-        length="5015613"
+        url="https://github.com/yemreak/yemreak-macos/releases/download/v0.5.1/yemreak-macOS.dmg"
+        sparkle:edSignature="i6NPpOzA4DQClb2UAU/oGQFvaGYTqYjx1Ljqyntc0bgAotI1OBOWevTkxXTO9IJ8NdhMDAmVgOmKJo2e9n+hCQ=="
+        length="8436664"
         type="application/octet-stream"/>
-      <sparkle:releaseNotesLink>https://github.com/yemreak/yemreak-macos/releases/tag/v0.5.0</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink>https://github.com/yemreak/yemreak-macos/releases/tag/v0.5.1</sparkle:releaseNotesLink>
     </item>
   </channel>
 </rss>

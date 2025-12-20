@@ -2,178 +2,104 @@
 
 > [Türkçe](CHANGELOG.md)
 
-## [0.5.0] - 2025-12-09
+## [0.5.1] No Confusion
 
-### New Features
+- "Recording lost in crash" → K0 backup, each chunk separate file.
+- "Chunk failed" → Auto retry.
+- "Cancelled but recording lost" → Cancelled recordings preserved.
+- "Screenshot has no context" → CleanShot integration, window info automatic.
 
-**Command Panel** `⌃⌘Space`
-- Alfred-like search panel - access all commands from one place
-- Actions Popover `⌘K`: Quick actions (Execute, Set Hotkey, Clear, Reset)
-- Nested Selectors: Settings submenu (→ to open, ← to go back)
-- Multi-select: Space to toggle, Enter to batch execute
+- "Right panel search not highlighted" → Highlights.
+- "Search gives irrelevant results" → Only matches.
+- "⌘A selects accidentally" → Removed.
+- "Can't copy from popover" → Click copy button.
 
-**Dictation**
-- Add Note `⌥S`: Add text note during recording (stack on right)
-- Settings: Language, Model, Silence Sensitivity selectors
+- "Copy different, paste different" → All same format.
+- "Each word pastes separately" → Pastes on type change.
+- "Did it paste or not?" → You see toast.
+- "Which format to output?" → Choose Sequential/XML/Reference/PDF.
+- "Whisper slow" → ElevenLabs cloud.
+- "Hard to switch provider" → Pick from menu.
 
-**Session**
-- Settings: Idle Reset, Lifecycle, Notifications
-- Previous Sessions: Multi-select for batch copy
+- "Which recording was important?" → Star it, tag it.
+- "No categories" → Drag to folder.
+- "Panel won't close" → Click outside.
+- "Can't type exact word" → Fuzzy search.
+- "Looking for ones with images" → Content type filter.
 
-**Display**
-- Display Toggle: Turn Studio Display or built-in on/off
+- "Where did I copy this from?" → You see the source.
+- "Which transcript was it?" → Search in Spotlight.
+- "Why was this screenshot here?" → You see the timestamp.
+- "Whisper got it wrong" → Edit from history.
 
-**System**
-- Text-to-Speech (TTS) `⌘⌥R`: Read selected text aloud
+- "Which category is this command?" → Scope badge.
+- "Is this English or Turkish?" → Full Turkish UI.
+- "Panel too small/big" → Dynamic size.
 
-### Improvements
-- Recently used commands appear first (MRU sorting)
-- Tab/Shift+Tab to navigate categories
-- Access turned-off displays via cache
-- Localized status notifications
-- Conditional hotkeys: ⌘W in Chrome closes tab
+---
 
-### Screenshots
+## [0.5.0] One Place
+
+- "Searching commands one by one" → Alfred-style panel `⌃⌘Space`.
+- "Hard to find settings" → Nested selectors. → open, ← back.
+- "Selecting one by one" → Multi-select. Space pick, Enter run.
+- "Can't add notes while talking" → `⌥S` for inline note.
+- "How long have I been working?" → Session tracking.
+- "Can't read text aloud" → `⌘⌥R` for TTS.
 
 ![Command Panel](images/v0.5.0/command-panel.png)
-![TTS Mini Player](images/v0.5.0/tts-mini-player.png)
-![Add Note](images/v0.5.0/add-note.png)
 
 ---
 
-## [0.4.3] - 2025-12-07
+## [0.4.3] Clear
 
-### Changes
-- **Hotkey swap**: `⌥A` = Voice only (human), `⌥⇧A` = Clipboard-aware (AI)
-- **Human-readable output**: Clipboard references shown as `[1:App]` with footer
-- **Full Turkish UI**: Menu bar, panels, alerts and all UI now in Turkish
-
-### Improvements
-- `dictation.getEntries` response includes meta (count, limit) for agent pagination awareness
-- Whisper hallucination filter removes garbage text ("Altyazi M.K.", "Subscribe", etc.)
-- Clipboard feedback shown in both modes (not just AI mode)
-- Scroll support for long clipboard previews (VS Code style)
-- Whisper double space between words fixed
-- Snippets now use markdown format (easier to edit)
-- About panel: "Voice Clipboard Manager" subtitle
-- About panel: Release date now displays correctly
-
-### Developer (Beta)
-- **Voice Snippet Suggestions**: Say keywords during recording to get snippet suggestions (1-5 hotkeys to copy)
+- "Which shortcut does what?" → `⌥A` human, `⌥⇧A` AI.
+- "Where did clipboard come from?" → `[1:App]` format.
+- "UI is in English" → Full Turkish.
 
 ---
 
-## [0.4.2] - 2025-12-07
+## [0.4.2] Works
 
-### Improvements
-- Event-driven chunk completion (replaces polling for faster response)
-- Thread-safe context key reading with AtomicContextKeys
-- License panel input field wider (340px) for better visibility
-- Sparkle version format changed to semantic (402, 403...)
-
-### Fixes
-- "Check for Updates" now correctly detects new versions
-- ESC key properly consumed during recording (no longer passes to other apps)
-- Recording state sync from single source (setIsRecording)
+- "Can't find updates" → Finds them.
+- "ESC doesn't work" → Works.
 
 ---
 
-## [0.4.1] - 2025-12-06
+## [0.4.1] You See
 
-### New Features
-- **Caps Lock Hyper Key**: Use Caps Lock as a modifier (Caps+A, Caps+B, etc.)
-- **HTTP Batch Requests**: Agent-friendly API with array-only format
-- **Dictation Hotkeys**: Assign hotkeys to switch language (Auto/English/Turkish) and model (Fast/Accurate)
-
-### Improvements
-- Hotkey panel opens with "All" filter by default
-- Extended keyboard key mappings for special characters
-- ESC closes hotkey panel when not recording
-- Adaptive clipboard polling (100ms during recording, 500ms idle)
-- "Report Issue..." menu item for quick GitHub feedback
-- "Open Logs" moved to Tools menu
-
-### Fixes
-- Hotkey registration and conflict detection fixed
-- Own paste no longer captured in clipboard history
-- ESC properly cancels transcription and clears clipboard toasts
-- Model switch blocked during recording/transcribing (prevents crash)
-- Stuck hint now shows above pipeline without overlap
-- ESC consumed during hotkey recording (no longer passes to other apps)
+- "Caps Lock is wasted" → Now a Hyper key.
+- "Can't see shortcuts" → Panel opens.
+- "Shortcuts conflict" → Conflict detection.
 
 ---
 
-## [0.4.0] - 2025-12-05
+## [0.4.0] No Wait
 
-### Transcription is Now Lightning Fast
-- Record as long as you want - transcription happens in the background
-- No more waiting after you stop recording
-- 70% faster than before
-- Cleaner results with automatic silence removal
-
-### New Features
-- **Dictation** `Option+Shift+A`: Voice to text, paste directly
-- **Clipboard Mode** `Option+A`: Include what you copied in your transcription for AI conversations
-- **Clipboard Stack**: See your copied items while recording, hover to preview
-- **Language Selection**: Choose your transcription language from the menu
-- **Model Selection**: Pick between Accurate or Fast transcription
-- **Silence Sensitivity**: Control how sensitive the recording is to pauses
-- **Session Tracking**: See how long you've been at your computer
-- **Idle Alerts**: Get reminded when you've been inactive too long (15min-2h)
-- **Sleep Detection**: Automatically resets after overnight breaks
-- **Session Notifications**: Know when you hit time milestones
-- **XDR Brightness**: Push your display brighter than the normal limit
-- **Keyboard Cleaner**: Lock your keyboard to safely wipe it down
-- **Hotkey Panel**: See and customize all shortcuts in one place
-- **Secure API Keys**: Your keys are stored safely in macOS Keychain
-- **Crash Reporting**: We know when something breaks so we can fix it
-
-### Better Experience
-- App never freezes while transcribing
-- Hotkeys respond instantly
-- Permissions asked only when needed
-- See transcription progress: REC -> Recorded -> % -> Pasted
-- Stuck? A hint appears after 3 seconds
-- See clipboard items inline in history
-- Fresh new icon
-
-### Menu & Settings
-- "Check for Updates..." now at top level
-- Auto-update toggle in About panel
-- Cleaner menu without developer options
-- Quick links to GitHub in About panel
-
-### Fixes
-- ESC key works everywhere now
-- Arrow keys work in search
-- Audio stops cleanly when you stop it
-- Session time saved between restarts
-
-### Screenshots
+- "Transcription makes me wait" → Instant.
+- "Can't start before previous ends" → Sequential recording.
+- "My copies don't reach AI" → `⌥A` synced with speech.
+- "I just want voice" → `⌥⇧A` pure transcription.
+- "Hours pass unnoticed" → Break reminders.
+- "Doesn't reset at night" → Sleep detection.
+- "Screen too dark" → XDR brightness.
+- "Can't clean keyboard" → Lock, wipe, unlock.
 
 ![Recording](images/v0.4.0/recording.png)
-![Dictation History](images/v0.4.0/dictation-history.png)
-![Session](images/v0.4.0/session.png)
-![Display Menu](images/v0.4.0/display-menu.png)
-![Tools](images/v0.4.0/tools.png)
-![Keyboard Cleaner](images/v0.4.0/keyboard-cleaner-panel.png)
-![About](images/v0.4.0/about.png)
 
 ---
 
-## [0.3.0] - 2025-11-28
+## [0.3.0] You Find
 
-### New Features
-- Control display brightness with F1/F2
-- Turn off your built-in display
-- Search through your transcription history
+- "Brightness not enough" → F1/F2.
+- "Internal display stays on" → Turn it off.
+- "Can't find old recording" → Search history.
 
 ---
 
-## [0.2.0] - 2025-11-26
+## [0.2.0] The Start
 
-### Initial Release
 - Voice to text
-- Global hotkeys
-- Menu bar interface
-- Automatic updates
+- Global shortcuts
+- Menu bar UI
+- Auto updates
