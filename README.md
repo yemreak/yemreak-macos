@@ -1,6 +1,6 @@
 # I work 10-14 hours with AI. I don't want to type. I want to talk.
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 > [Turkce](landing.md)
 
